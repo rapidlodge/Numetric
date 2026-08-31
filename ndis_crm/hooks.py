@@ -205,7 +205,7 @@ fixtures = [
     },
     {
         "doctype": "CRM Form Script",
-        "filters": [["name", "in", ["NDIS CRM Deal Actions"]]],
+        "filters": [["name", "in", ["NDIS CRM Lead Actions", "NDIS CRM Deal Actions"]]],
     },
     {
         "doctype": "Client Script",

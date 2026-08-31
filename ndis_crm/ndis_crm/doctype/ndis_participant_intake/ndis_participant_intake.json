@@ -62,14 +62,14 @@
    "fieldname": "participant_lead",
    "fieldtype": "Link",
    "in_list_view": 1,
-   "label": "Participant Lead",
-   "options": "Lead"
+   "label": "CRM Lead",
+   "options": "CRM Lead"
   },
   {
    "fieldname": "opportunity",
    "fieldtype": "Link",
-   "label": "Opportunity",
-   "options": "Opportunity"
+   "label": "CRM Deal",
+   "options": "CRM Deal"
   },
   {
    "default": "Draft",
