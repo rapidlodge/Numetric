@@ -1,0 +1,20 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "CRM Fields Layout",
+  "dt": "CRM Deal",
+  "layout": "[]",
+  "modified": "2026-08-22 12:23:38.167706",
+  "name": "CRM Deal-Data Fields",
+  "type": "Data Fields"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "CRM Fields Layout",
+  "dt": "CRM Lead",
+  "layout": "[]",
+  "modified": "2026-08-22 12:23:38.799476",
+  "name": "CRM Lead-Data Fields",
+  "type": "Data Fields"
+ }
+]

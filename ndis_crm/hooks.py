@@ -208,6 +208,13 @@ fixtures = [
         "filters": [["name", "in", ["NDIS CRM Lead Actions", "NDIS CRM Deal Actions"]]],
     },
     {
+        "doctype": "CRM Fields Layout",
+        "filters": [
+            ["dt", "in", ["CRM Lead", "CRM Deal"]],
+            ["type", "=", "Data Fields"],
+        ],
+    },
+    {
         "doctype": "Client Script",
         "filters": [["name", "in", CLIENT_SCRIPT_FIXTURES]],
     },
