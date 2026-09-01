@@ -240,6 +240,11 @@ fixtures = [
     },
     {"doctype": "NDIS Document Type"},
     {"doctype": "NDIS Service Document Rule"},
+    {
+        "doctype": "Custom DocPerm",
+        "filters": [["parent", "in", ["CRM Lead", "CRM Deal"]]],
+        "prefix": "zz_ndis",
+    },
 ]
 
 # Document Events
